@@ -158,3 +158,10 @@ The included CSV is a small synthetic teaching dataset created for this reposito
 ## License
 
 Choose and add an open-source license before inviting reuse. If you do not add one, others do not automatically receive permission to reuse the code.
+## 📸 Application Screenshots
+
+### Phishing Email Detection
+![Phishing Detection](screenshots/phishing-detection.png)
+
+### Legitimate Email Detection
+![Legitimate Email](screenshots/legitimate-email.png)
