@@ -161,7 +161,7 @@ Choose and add an open-source license before inviting reuse. If you do not add o
 ## 📸 Application Screenshots
 
 ### Phishing Email Detection
-![Phishing Detection](screenshots/phishing-detection.png)
+![Phishing Detection](./screenshots/phishing-detection.png.jpeg)
 
 ### Legitimate Email Detection
-![Legitimate Email](screenshots/legitimate-email.png)
+![Legitimate Email](./screenshots/legitimate-email.png.jpeg)
