@@ -158,6 +158,54 @@ The included CSV is a small synthetic teaching dataset created for this reposito
 ## License
 
 Choose and add an open-source license before inviting reuse. If you do not add one, others do not automatically receive permission to reuse the code.
+## 🎯 Project Overview
+
+Phishing Email Detection is a machine learning-based application developed using Python. It analyzes email text and predicts whether an email is phishing or legitimate.
+
+## ⚙️ Technologies Used
+- Python
+- Scikit-learn
+- Pandas
+- TF-IDF Vectorization
+- Logistic Regression
+- Streamlit
+
+## ✨ Features
+- Detects phishing emails
+- Identifies legitimate emails
+- Displays prediction results
+- Shows phishing and legitimate scores
+- Interactive web interface using Streamlit
+
+## 🚀 How to Run the Project
+
+**1. Clone the repository**
+```bash
+git clone https://github.com/rakshithayalla10/Phishing-Email-Detection.git
+```
+
+**2. Open the project folder**
+```bash
+cd Phishing-Email-Detection
+```
+
+**3. Install dependencies**
+```bash
+python -m pip install -r requirements.txt
+```
+
+**4. Train the model**
+```bash
+python train_model.py
+```
+
+**5. Run the application**
+```bash
+python -m streamlit run app.py
+```
+
+## ⚠️ Disclaimer
+This is an educational project using a small synthetic dataset. Predictions are not a guarantee of email safety. Always verify suspicious emails independently.
 ## 📸 Application Screenshots
 
 ### Phishing Email Detection
